@@ -1,0 +1,57 @@
+{
+  "name": "Kazi Telecom",
+  "short_name": "Kazi Telecom",
+  "description": "Grameenphone, Robi, Airtel ও Banglalink-এর minute, MB, SMS ও family pack এক জায়গায়।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F7FB",
+  "theme_color": "#0E7C66",
+  "lang": "bn",
+  "categories": [
+    "utilities",
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "প্যাকেজ দেখুন",
+      "short_name": "Packages",
+      "description": "Browse all recharge packages",
+      "url": "/#catalog",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
